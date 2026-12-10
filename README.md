@@ -22,4 +22,4 @@ Sistema de chamados de TI: Spring Boot 4, React 19 + TypeScript e PostgreSQL, co
 
 ## 📫 Contato
 
-Pelo próprio GitHub: abra uma conversa ou me marque em um issue.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/allan-gabriel-torres-tavares-5a493943a)
